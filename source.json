@@ -4,8 +4,13 @@
   "version": "v6.0.7",
   "commit_sha": "5ae1354e589c5a67345fb2c6e65b025ff676d7c7",
   "url": "https://github.com/PaulHatch/semantic-version",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/PaulHatch/semantic-version/v6.0.7/sha256-5e1071416c4dc06e817c393e96064e0d65b1ccf232b276abe868ad7deb925a01.tar.gz",
+    "sha256": "5e1071416c4dc06e817c393e96064e0d65b1ccf232b276abe868ad7deb925a01",
+    "size_bytes": 566952
+  }
 }
